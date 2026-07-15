@@ -2,6 +2,6 @@
     "overdue_count": 2,
     "items": [
         {"id": "CLN-003", "borrower": "Summit Holdings", "review_due": "2026-07-01", "days_overdue": 14, "assigned_to": "J. Martinez"},
-        {"id": "CLN-007", "borrower": "Redwood Capital", "review_due": "2026-07-10", "days_overdue": 5, "assigned_to": "S. Chen"}
+        {"id": "CLN-007", "borrower": "Redwood Capital Funds", "review_due": "2026-07-10", "days_overdue": 5, "assigned_to": "S. Chen"}
     ]
 }
