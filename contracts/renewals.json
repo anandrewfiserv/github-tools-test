@@ -1,0 +1,8 @@
+{
+    "pending_count": 3,
+    "renewals": [
+        {"id": "CLN-004", "borrower": "Pacific Ltd", "current_maturity": "2026-08-15", "proposed_rate": "5.1%", "proposed_term_months": 24, "status": "pending_approval"},
+        {"id": "CLN-005", "borrower": "NorthStar Finance", "current_maturity": "2026-08-30", "proposed_rate": "4.9%", "proposed_term_months": 36, "status": "docs_required"},
+        {"id": "CLN-006", "borrower": "Meridian Group", "current_maturity": "2026-09-10", "proposed_rate": "5.3%", "proposed_term_months": 12, "status": "pending_approval"}
+    ]
+} 
