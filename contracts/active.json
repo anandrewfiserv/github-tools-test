@@ -6,7 +6,7 @@
         "overdue_reviews": 2
     },
     "contracts": [
-        {"id": "CLN-001", "borrower": "Acme Corp", "amount": "$500,000", "rate": "5.2%", "maturity": "2027-03-15", "status": "active"},
+        {"id": "CLN-001", "borrower": "Acme Corp", "amount": "$1,500,000", "rate": "5.2%", "maturity": "2027-03-15", "status": "active"},
         {"id": "CLN-002", "borrower": "GlobalTech Inc", "amount": "$1,200,000", "rate": "4.8%", "maturity": "2026-11-30", "status": "active"},
         {"id": "CLN-003", "borrower": "Summit Holdings", "amount": "$750,000", "rate": "5.5%", "maturity": "2026-09-01", "status": "under_review"},
         {"id": "CLN-004", "borrower": "Pacific Ltd", "amount": "$300,000", "rate": "5.0%", "maturity": "2026-08-15", "status": "active"},
